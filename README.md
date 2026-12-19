@@ -1,4 +1,17 @@
-# 事实整理与附件编排
+# Word／Excel 事实整理与附件打包
+
+[中文](README.md) · [English](README.en.md) · [下载 ZIP](https://github.com/GlennParkerGP831-stack/fact-assembly-attachment-pack/archive/refs/heads/main.zip) · [试跑一个例子](#先试一个例子)
+
+**按清单打包这次要交的附件：旧材料不重发，缺件不出包。** 面向审计底稿、尽调补件和其他多附件交接。无需安装即可打开模板与虚构示例；运行本地打包工具需要 Python 3.9+。
+
+```mermaid
+flowchart LR
+  A["Word / Excel"] --> B["列明编号、文件名和处理状态"]
+  B --> C["只选本次打包"]
+  C --> D{"预览并核对"}
+  D -->|"确认且齐全"| E["生成附件 ZIP，主件另附"]
+  D -->|"缺件或版本不明"| F["停止并核对"]
+```
 
 版本 0.1.0。用一份清单说明这次要交哪些文件。正文可以多次引用同一份证据，清单只为每个文件保留一行。适用于新编的事实整理材料与多附件交接。
 
