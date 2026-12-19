@@ -1,6 +1,6 @@
 # Word / Excel Fact Assembly & Attachment Pack
 
-[中文](README.md) · [English](README.en.md) · [Download ZIP](https://github.com/GlennParkerGP831-stack/fact-assembly-attachment-pack/archive/refs/heads/main.zip) · [Try a sample](#try-a-sample)
+[中文](README.md) · [English](README.en.md) · [Download ZIP](https://github.com/GlennParkerGP831-stack/fact-assembly-attachment-pack/releases/download/v0.1.0/fact-assembly-attachment-pack-v0.1.0.zip) · [Try a sample](#try-a-sample)
 
 **Pack only the attachments you intend to hand over.** Useful for audit evidence, due-diligence supplements and other document handovers. The Agent Skill prepares and checks the manifest. The optional local tool previews the selection and creates an attachment ZIP after confirmation. Share the main document separately.
 
