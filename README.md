@@ -1,6 +1,6 @@
 # Word／Excel 事实整理与附件打包
 
-[中文](README.md) · [English](README.en.md) · [下载 ZIP](https://github.com/GlennParkerGP831-stack/fact-assembly-attachment-pack/archive/refs/heads/main.zip) · [试跑一个例子](#先试一个例子)
+[中文](README.md) · [English](README.en.md) · [下载 ZIP](https://github.com/GlennParkerGP831-stack/fact-assembly-attachment-pack/releases/download/v0.1.0/fact-assembly-attachment-pack-v0.1.0.zip) · [试跑一个例子](#先试一个例子)
 
 **按清单打包这次要交的附件：旧材料不重发，缺件不出包。** 面向审计底稿、尽调补件和其他多附件交接。无需安装即可打开模板与虚构示例；运行本地打包工具需要 Python 3.9+。
 
